@@ -1,0 +1,33 @@
+import { useState, useEffect } from 'react'
+
+interface MousePosition {
+  clientX: number
+  clientY: number
+  normalizedX: number
+  normalizedY: number
+}
+
+export function useMousePosition(): MousePosition {
+  const [position, setPosition] = useState<MousePosition>({
+    clientX: 0,
+    clientY: 0,
+    normalizedX: 0,
+    normalizedY: 0,
+  })
+
+  useEffect(() => {
+    const handleMouseMove = (e: MouseEvent) => {
+      setPosition({
+        clientX: e.clientX,
+        clientY: e.clientY,
+        normalizedX: (e.clientX / window.innerWidth) * 2 - 1,
+        normalizedY: -((e.clientY / window.innerHeight) * 2 - 1),
+      })
+    }
+
+    window.addEventListener('mousemove', handleMouseMove, { passive: true })
+    return () => window.removeEventListener('mousemove', handleMouseMove)
+  }, [])
+
+  return position
+}
