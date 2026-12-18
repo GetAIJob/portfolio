@@ -34,14 +34,14 @@ export function Loader() {
                 }}
               />
             </motion.div>
-            {/* GSL initials */}
+            {/* GS initials */}
             <motion.span
               className="text-xs tracking-[0.3em] uppercase text-[#c8a97e]"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 0.5 }}
             >
-              GSL
+              GS
             </motion.span>
           </div>
         </motion.div>
