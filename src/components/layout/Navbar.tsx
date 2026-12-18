@@ -48,7 +48,7 @@ export function Navbar() {
             className="text-sm font-medium tracking-widest uppercase text-[#f5f5f5]"
             data-cursor="pointer"
           >
-            GrowthSite Lab<span className="text-[#c8a97e]">.</span>
+            GrowthSite<span className="text-[#c8a97e]">.</span>
           </button>
 
           {/* Desktop nav links */}

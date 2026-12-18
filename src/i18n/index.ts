@@ -12,7 +12,7 @@ const resources = {
         contact: 'Contact',
       },
       hero: {
-        pretitle: 'GrowthSite Lab',
+        pretitle: 'GrowthSite',
         title: 'Crafting Digital\nMasterpieces',
         subtitle: 'We create immersive digital experiences at the intersection of design, technology, and art.',
         cta: 'Explore Work',
@@ -45,13 +45,11 @@ const resources = {
         label: 'Get in Touch',
         title: "Let's Create Something\nExtraordinary",
         subtitle: 'Have a project in mind? Reach out and let\'s make it real.',
-        button: 'Chat on WhatsApp',
+        button: 'Start a project',
       },
       footer: {
         tagline: 'Crafting digital experiences that transcend the ordinary.',
-        copyright: '© 2024 GrowthSite Lab. All rights reserved.',
-        whatsapp: 'WhatsApp',
-        email: 'hello@risesitelab.com',
+        copyright: '© 2026 GrowthSite. All rights reserved.',
       },
       legal: {
         privacy: 'Privacy Policy',
@@ -69,7 +67,7 @@ const resources = {
         contact: 'Contact',
       },
       hero: {
-        pretitle: 'GrowthSite Lab',
+        pretitle: 'GrowthSite',
         title: 'Digitale\nMeesterwerken',
         subtitle: 'Wij creëren meeslepende digitale ervaringen op het snijvlak van design, technologie en kunst.',
         cta: 'Ontdek Werk',
@@ -102,13 +100,11 @@ const resources = {
         label: 'Contact',
         title: 'Laten We Iets\nBuitengewoons Creëren',
         subtitle: 'Heb je een project in gedachten? Neem contact op en laten we het werkelijkheid maken.',
-        button: 'Chat op WhatsApp',
+        button: 'Start een project',
       },
       footer: {
         tagline: 'Digitale ervaringen creëren die het gewone overstijgen.',
-        copyright: '© 2024 GrowthSite Lab. Alle rechten voorbehouden.',
-        whatsapp: 'WhatsApp',
-        email: 'hello@risesitelab.com',
+        copyright: '© 2026 GrowthSite. Alle rechten voorbehouden.',
       },
       legal: {
         privacy: 'Privacybeleid',
@@ -126,7 +122,7 @@ const resources = {
         contact: 'Contact',
       },
       hero: {
-        pretitle: 'GrowthSite Lab',
+        pretitle: 'GrowthSite',
         title: 'Créer des\nChefs-d\'œuvre Numériques',
         subtitle: 'Nous créons des expériences numériques immersives à l\'intersection du design, de la technologie et de l\'art.',
         cta: 'Explorer nos Travaux',
@@ -159,13 +155,11 @@ const resources = {
         label: 'Nous Contacter',
         title: 'Créons Quelque Chose\nd\'Extraordinaire',
         subtitle: 'Vous avez un projet en tête ? Contactez-nous et concrétisons-le.',
-        button: 'Discuter sur WhatsApp',
+        button: 'Démarrer un projet',
       },
       footer: {
         tagline: 'Créer des expériences numériques qui transcendent l\'ordinaire.',
-        copyright: '© 2024 GrowthSite Lab. Tous droits réservés.',
-        whatsapp: 'WhatsApp',
-        email: 'hello@risesitelab.com',
+        copyright: '© 2026 GrowthSite. Tous droits réservés.',
       },
       legal: {
         privacy: 'Politique de Confidentialité',
@@ -183,7 +177,7 @@ const resources = {
         contact: 'Contatti',
       },
       hero: {
-        pretitle: 'GrowthSite Lab',
+        pretitle: 'GrowthSite',
         title: 'Creare\nCapolavori Digitali',
         subtitle: 'Creiamo esperienze digitali immersive all\'intersezione di design, tecnologia e arte.',
         cta: 'Scopri i Lavori',
@@ -216,13 +210,11 @@ const resources = {
         label: 'Contattaci',
         title: 'Creiamo Qualcosa\ndi Straordinario',
         subtitle: 'Hai un progetto in mente? Contattaci e realizziamolo.',
-        button: 'Chatta su WhatsApp',
+        button: 'Avvia un progetto',
       },
       footer: {
         tagline: 'Creare esperienze digitali che trascendono l\'ordinario.',
-        copyright: '© 2024 GrowthSite Lab. Tutti i diritti riservati.',
-        whatsapp: 'WhatsApp',
-        email: 'hello@risesitelab.com',
+        copyright: '© 2026 GrowthSite. Tutti i diritti riservati.',
       },
       legal: {
         privacy: 'Privacy Policy',

@@ -49,24 +49,15 @@ export function Contact() {
           className="flex flex-col items-center gap-4"
         >
           <Button
-            variant="whatsapp"
-            href="https://wa.me/32471725086"
+            variant="primary"
+            href="https://risesitelab.com/#contact"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
+            showArrow
             data-cursor="pointer"
           >
             {t('contact.button')}
           </Button>
-
-          <p className="text-[#525252] text-sm">+32 471 72 50 86</p>
-
-          <a
-            href="mailto:hello@risesitelab.com"
-            className="text-sm text-[#525252] hover:text-[#a3a3a3] transition-colors duration-200"
-            data-cursor="pointer"
-          >
-            hello@risesitelab.com
-          </a>
         </motion.div>
       </div>
     </section>
