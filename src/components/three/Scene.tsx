@@ -20,7 +20,7 @@ export function Scene({ mousePosition }: SceneProps) {
         <pointLight position={[5, 5, 3]} intensity={1.5} color="#c8a97e" />
         <pointLight position={[-5, -3, 2]} intensity={0.8} color="#ffffff" />
         <pointLight position={[0, 6, -2]} intensity={0.6} color="#e0c9a6" />
-        <Environment preset="night" />
+        <Environment files="/hdri/dikhololo_night_1k.hdr" />
         <FloatingObjects mousePosition={mousePosition} />
         <ParticleField />
       </Suspense>
