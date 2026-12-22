@@ -31,7 +31,7 @@
     "open": "Ouvrir le site",
     "newTab": "s’ouvre dans un nouvel onglet",
     "shot": "Page d’accueil de {{name}}",
-    "speed": "{{tool}}, {{date}} : mobile {{mobile}}, ordinateur {{desktop}}",
+    "speed": "Performance {{tool}}, {{date}} : mobile {{mobile}}, ordinateur {{desktop}}",
     "siteLang": "Langue du site",
     "stack": "Réalisé avec",
     "gallery": "Galerie 3D de toutes les réalisations"
@@ -74,7 +74,7 @@
     "belleza-depilaria-valencia": "Concept d’épilation et d’esthétique avec demande de rendez-vous.",
     "lea-maquillage-nice": "Concept de maquillage permanent : sourcils, lèvres et eye-liner.",
     "studio-confidence": "Concept de studio de maquillage permanent centré sur les sourcils.",
-    "cabiria-tattoo-naples": "Concept de studio de tatouage fineline avec portfolio numéroté."
+    "cabiria-tattoo-naples": "Concept de studio de tatouage fineline avec aperçu de lettering et tarifs."
   },
   "quote": {
     "title": "Parole d’un client réel",
@@ -112,8 +112,9 @@
     "saas": "Sites SaaS et produits",
     "saasText": "De la page d’atterrissage au site marketing complet.",
     "audit": "Audit de site web",
-    "auditText": "Un audit écrit de 5 pages maximum : performance, SEO, accessibilité et UX, avec une liste de corrections priorisée.",
-    "cta": "Parlez-nous de votre site"
+    "auditText": "Un audit écrit de 5 pages maximum : performance, SEO, accessibilité et UX, avec une liste de corrections priorisée. Audit d’un site SaaS ou produit à partir de $399.",
+    "cta": "Parlez-nous de votre site",
+    "saasRange": "$1 200–$4 500+"
   },
   "faq": {
     "title": "Questions et réponses",

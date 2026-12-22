@@ -17,5 +17,11 @@ void loadEnglish().then((en) => {
   else createRoot(root).render(app)
   const stored = storedLanguage()
   // After hydration has committed, so the first client render matches the server markup.
-  if (stored && stored !== 'en') requestAnimationFrame(() => setTimeout(() => void setLanguage(stored, false), 0))
+  if (stored && stored !== 'en') requestAnimationFrame(() =>
+      setTimeout(async () => {
+        await setLanguage(stored, false)
+        const target = location.hash && document.getElementById(location.hash.slice(1))
+        if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: 'instant' }))
+      }, 0),
+    )
 })

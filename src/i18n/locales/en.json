@@ -31,7 +31,7 @@
     "open": "Open live site",
     "newTab": "opens in a new tab",
     "shot": "Home page of {{name}}",
-    "speed": "{{tool}}, {{date}}: mobile {{mobile}}, desktop {{desktop}}",
+    "speed": "{{tool}} performance, {{date}}: mobile {{mobile}}, desktop {{desktop}}",
     "siteLang": "Site language",
     "stack": "Built with",
     "gallery": "3D gallery of all builds"
@@ -74,7 +74,7 @@
     "belleza-depilaria-valencia": "Hair removal and aesthetics concept with appointment requests.",
     "lea-maquillage-nice": "Permanent make-up concept for brows, lips and eyeliner.",
     "studio-confidence": "Permanent make-up studio concept focused on brows.",
-    "cabiria-tattoo-naples": "Fineline tattoo studio concept with a numbered portfolio."
+    "cabiria-tattoo-naples": "Fineline tattoo studio concept with a lettering preview and price list."
   },
   "quote": {
     "title": "From a real client",
@@ -112,8 +112,9 @@
     "saas": "SaaS and product sites",
     "saasText": "Landing pages to full marketing suites.",
     "audit": "Website Audit",
-    "auditText": "A written audit of up to 5 pages: performance, SEO, accessibility and UX, with a prioritized fix list.",
-    "cta": "Ask about your site"
+    "auditText": "A written audit of up to 5 pages: performance, SEO, accessibility and UX, with a prioritized fix list. SaaS or product site audits start from $399.",
+    "cta": "Ask about your site",
+    "saasRange": "$1,200–$4,500+"
   },
   "faq": {
     "title": "Questions and answers",

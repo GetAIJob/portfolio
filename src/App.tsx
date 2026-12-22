@@ -3,7 +3,7 @@ import { Header } from './components/Header'
 import { SceneSlot } from './components/SceneSlot'
 import { Work } from './components/Work'
 import { builds } from './content/builds'
-import { AUDIT_PRICE, CONTACT, PRIVACY, QUOTE, QUOTE_BY, SAAS_RANGE, START_PRICE, STUDIO, TERMS, tiers, YEAR } from './content/site'
+import { AUDIT_PRICE, CONTACT, PRIVACY, QUOTE, QUOTE_BY, START_PRICE, STUDIO, TERMS, tiers, YEAR } from './content/site'
 import { LANGS } from './i18n'
 
 function Hero() {
@@ -91,7 +91,7 @@ function Services() {
           <li className="panel">
             <h3>{t('services.saas')}</h3>
             <p className="price">
-              <strong>{SAAS_RANGE}</strong> <span>{t('services.once')}</span>
+              <strong>{t('services.saasRange')}</strong> <span>{t('services.once')}</span>
             </p>
             <p>{t('services.saasText')}</p>
           </li>

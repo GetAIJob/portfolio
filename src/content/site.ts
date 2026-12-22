@@ -12,7 +12,6 @@ export const tiers = [
   { id: 'standard', name: 'Standard', price: '$500' },
   { id: 'premium', name: 'Premium', price: '$700' },
 ] as const
-export const SAAS_RANGE = '$1,200–$4,500+'
 export const AUDIT_PRICE = '$199'
 
 /** Verbatim from src/content/proof.ts of the studio site. Never reword, never translate. */

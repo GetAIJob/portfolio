@@ -31,7 +31,7 @@
     "open": "Live website openen",
     "newTab": "opent in een nieuw tabblad",
     "shot": "Startpagina van {{name}}",
-    "speed": "{{tool}}, {{date}}: mobiel {{mobile}}, desktop {{desktop}}",
+    "speed": "{{tool}}-prestaties, {{date}}: mobiel {{mobile}}, desktop {{desktop}}",
     "siteLang": "Taal van de site",
     "stack": "Gebouwd met",
     "gallery": "3D-galerij van alle websites"
@@ -74,7 +74,7 @@
     "belleza-depilaria-valencia": "Concept voor ontharing en esthetiek met afspraakaanvraag.",
     "lea-maquillage-nice": "Concept voor permanente make-up van wenkbrauwen, lippen en eyeliner.",
     "studio-confidence": "Concept voor een PMU-studio met focus op wenkbrauwen.",
-    "cabiria-tattoo-naples": "Concept voor een fineline-tattoostudio met genummerd portfolio."
+    "cabiria-tattoo-naples": "Concept voor een fineline-tattoostudio met lettering-voorbeeld en prijslijst."
   },
   "quote": {
     "title": "Van een echte klant",
@@ -89,7 +89,7 @@
       "for": "Eén pagina met uw diensten en een manier om contact op te nemen.",
       "f1": "Website van één pagina",
       "f2": "Contactformulier en contactknop",
-      "f3": "Eerst mobiel, snel ladend",
+      "f3": "Ontworpen voor mobiel, laadt snel",
       "f4": "Pagina’s voor privacy, voorwaarden en terugbetaling",
       "f5": "Overdracht naar uw domein"
     },
@@ -112,13 +112,14 @@
     "saas": "SaaS- en productwebsites",
     "saasText": "Van landingspagina tot volledige marketingsite.",
     "audit": "Website-audit",
-    "auditText": "Een schriftelijke audit van maximaal 5 pagina’s: prestaties, SEO, toegankelijkheid en UX, met een geprioriteerde actielijst.",
-    "cta": "Vraag naar uw website"
+    "auditText": "Een schriftelijke audit van maximaal 5 pagina’s: prestaties, SEO, toegankelijkheid en UX, met een geprioriteerde actielijst. Audits van SaaS- of productwebsites vanaf $399.",
+    "cta": "Stel een vraag over uw website",
+    "saasRange": "$1.200–$4.500+"
   },
   "faq": {
     "title": "Vragen en antwoorden",
     "q1": "Wat kost een website?",
-    "a1": "Vanaf $400, eenmalig: Basic $400, Standard $500, Premium $700. SaaS-websites kosten $1,200–$4,500+ en een schriftelijke website-audit $199.",
+    "a1": "Vanaf $400, eenmalig: Basic $400, Standard $500, Premium $700. SaaS-websites kosten $1.200–$4.500+ en een schriftelijke website-audit $199.",
     "q2": "Hoe lang duurt het?",
     "a2": "De oplevering duurt 2–7 werkdagen, afhankelijk van de omvang van het project.",
     "q3": "Zijn dit echte klanten?",

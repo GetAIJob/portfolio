@@ -50,7 +50,7 @@ const scores: Record<string, Score> = {
 export const builds: Build[] = [
   { slug: 'green-73', name: 'Green 73', url: site('green-73'), categories: ['restaurant'], siteLang: 'multi', stack: 'reactPlain', real: true, caseUrl: caseStudy('restaurant-website'), caseLive: false },
   demo('lovely-nails', 'Lovely Nails', ['nails'], 'Eindhoven', 'en', 'static', 'nail-salon-website'),
-  demo('plantin-beauty', 'Plantin Beauty Studio', ['beauty'], 'Antwerp', 'en', 'react', 'beauty-studio-website'),
+  demo('plantin-beauty', 'Plantin Beauty Studio', ['beauty', 'pmu'], 'Antwerp', 'en', 'react', 'beauty-studio-website'),
   demo('beaute-toulouse', 'Ongles & Beauté', ['nails', 'beauty'], 'Toulouse', 'fr', 'react', 'nail-salon-website'),
   demo('napoli-ink', 'Napoli Ink Studio', ['tattoo'], 'Naples', 'en', 'static', 'tattoo-studio-website'),
   demo('belleza-depilaria-valencia', 'Belleza Depilaria', ['beauty'], 'Valencia', 'es', 'static', 'waxing-studio-website'),
