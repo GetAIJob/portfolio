@@ -1,0 +1,147 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "label": "Hoofdmenu",
+    "work": "Werk",
+    "services": "Prijzen",
+    "faq": "Vragen",
+    "contact": "Contact",
+    "open": "Menu openen",
+    "close": "Menu sluiten",
+    "menu": "Menu",
+    "language": "Taal",
+    "home": "GrowthSite Portfolio, naar boven"
+  },
+  "hero": {
+    "title": "Website-casestudy’s voor salons, studio’s en lokale ondernemers",
+    "lead": "Live websites die u kunt openen en testen, gemeten snelheid en eenmalige prijzen.",
+    "work": "Bekijk het werk",
+    "prices": "Bekijk de prijzen",
+    "statBuilds": "live websites te zien",
+    "statLangs": "talen van deze site",
+    "statPrice": "vanafprijs, eenmalig betaald",
+    "statsLabel": "Kerncijfers"
+  },
+  "work": {
+    "title": "De websites",
+    "intro": "Eén echte klantwebsite en acht conceptwebsites voor demobedrijven.",
+    "filterLabel": "Filteren op type",
+    "concept": "Conceptwebsite (demobedrijf)",
+    "real": "Echte klant",
+    "open": "Live website openen",
+    "newTab": "opent in een nieuw tabblad",
+    "shot": "Startpagina van {{name}}",
+    "speed": "{{tool}}, {{date}}: mobiel {{mobile}}, desktop {{desktop}}",
+    "siteLang": "Taal van de site",
+    "stack": "Gebouwd met",
+    "gallery": "3D-galerij van alle websites"
+  },
+  "filters": {
+    "all": "Alle",
+    "nails": "Nagels",
+    "beauty": "Beauty",
+    "pmu": "PMU",
+    "tattoo": "Tattoo",
+    "restaurant": "Restaurant"
+  },
+  "city": {
+    "Eindhoven": "Eindhoven",
+    "Antwerp": "Antwerpen",
+    "Toulouse": "Toulouse",
+    "Naples": "Napels",
+    "Valencia": "Valencia",
+    "Nice": "Nice",
+    "Marseille": "Marseille"
+  },
+  "langs": {
+    "en": "Engels",
+    "fr": "Frans",
+    "es": "Spaans",
+    "it": "Italiaans",
+    "multi": "Meertalig"
+  },
+  "stacks": {
+    "static": "Statische HTML",
+    "react": "React + Vite, vooraf gerenderd",
+    "reactPlain": "React"
+  },
+  "desc": {
+    "green-73": "Plantaardig mediterraan restaurant met een 3D-menu in meerdere talen.",
+    "lovely-nails": "Concept voor een nagelsalon met galerij en afspraakaanvraag.",
+    "plantin-beauty": "Concept voor een schoonheidsstudio met een uitgesplitst behandelmenu.",
+    "beaute-toulouse": "Nagel- en beautyconcept met duur en prijs per behandeling.",
+    "napoli-ink": "Concept voor een tattoostudio met portfoliofilters en boekingsaanvraag.",
+    "belleza-depilaria-valencia": "Concept voor ontharing en esthetiek met afspraakaanvraag.",
+    "lea-maquillage-nice": "Concept voor permanente make-up van wenkbrauwen, lippen en eyeliner.",
+    "studio-confidence": "Concept voor een PMU-studio met focus op wenkbrauwen.",
+    "cabiria-tattoo-naples": "Concept voor een fineline-tattoostudio met genummerd portfolio."
+  },
+  "quote": {
+    "title": "Van een echte klant",
+    "note": "Green 73, geciteerd in het oorspronkelijke Engels."
+  },
+  "services": {
+    "title": "Diensten en prijzen",
+    "intro": "Elke prijs betaalt u eenmalig.",
+    "once": "eenmalig",
+    "delivery": "Oplevering: 2–7 werkdagen, afhankelijk van de omvang van het project.",
+    "basic": {
+      "for": "Eén pagina met uw diensten en een manier om contact op te nemen.",
+      "f1": "Website van één pagina",
+      "f2": "Contactformulier en contactknop",
+      "f3": "Eerst mobiel, snel ladend",
+      "f4": "Pagina’s voor privacy, voorwaarden en terugbetaling",
+      "f5": "Overdracht naar uw domein"
+    },
+    "standard": {
+      "for": "U wilt ook een dienstenpagina, een galerij en een kaart.",
+      "f1": "Alles van Basic",
+      "f2": "Homepagina met meerdere secties en dienstenpagina",
+      "f3": "Galerij of portfolio",
+      "f4": "Kaart bij de contactgegevens",
+      "f5": "Gestructureerde gegevens en 30 dagen ondersteuning"
+    },
+    "premium": {
+      "for": "U neemt online boekingen aan of werkt op meerdere locaties.",
+      "f1": "Alles van Standard",
+      "f2": "Boekingsproces of Calendly-koppeling",
+      "f3": "Fotografie-advies en regie",
+      "f4": "Structuur voor meerdere locaties of diensten",
+      "f5": "Doel Lighthouse 95+ en 60 dagen ondersteuning"
+    },
+    "saas": "SaaS- en productwebsites",
+    "saasText": "Van landingspagina tot volledige marketingsite.",
+    "audit": "Website-audit",
+    "auditText": "Een schriftelijke audit van maximaal 5 pagina’s: prestaties, SEO, toegankelijkheid en UX, met een geprioriteerde actielijst.",
+    "cta": "Vraag naar uw website"
+  },
+  "faq": {
+    "title": "Vragen en antwoorden",
+    "q1": "Wat kost een website?",
+    "a1": "Vanaf $400, eenmalig: Basic $400, Standard $500, Premium $700. SaaS-websites kosten $1,200–$4,500+ en een schriftelijke website-audit $199.",
+    "q2": "Hoe lang duurt het?",
+    "a2": "De oplevering duurt 2–7 werkdagen, afhankelijk van de omvang van het project.",
+    "q3": "Zijn dit echte klanten?",
+    "a3": "Eén wel: Green 73, een restaurant. De andere acht zijn conceptwebsites voor verzonnen demobedrijven, om te tonen wat elk type website kan.",
+    "q4": "Gebruikt u sjablonen of paginabouwers?",
+    "a4": "Geen paginabouwers en geen WordPress. Elke website wordt in code geschreven, in gewone HTML, CSS en JavaScript of in React.",
+    "q5": "Wat moet ik opsturen?",
+    "a5": "Uw bedrijfsnaam, diensten en prijzen, openingstijden, de foto’s die u hebt en wat bezoekers op de site moeten doen. Verstuur het via het contactformulier op risesitelab.com."
+  },
+  "contact": {
+    "title": "Vertel ons over uw zaak",
+    "text": "Gebruik het contactformulier op de website van de studio.",
+    "button": "Contactformulier openen"
+  },
+  "footer": {
+    "work": "Werk",
+    "services": "Diensten",
+    "studio": "Studio",
+    "site": "Website van de studio",
+    "contact": "Contactformulier",
+    "privacy": "Privacy",
+    "terms": "Voorwaarden",
+    "built": "Gebouwd door",
+    "top": "Terug naar boven"
+  }
+}

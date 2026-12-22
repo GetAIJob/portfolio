@@ -1,0 +1,147 @@
+{
+  "skip": "Vai al contenuto",
+  "nav": {
+    "label": "Principale",
+    "work": "Lavori",
+    "services": "Prezzi",
+    "faq": "Domande",
+    "contact": "Contatti",
+    "open": "Apri il menu",
+    "close": "Chiudi il menu",
+    "menu": "Menu",
+    "language": "Lingua",
+    "home": "GrowthSite Portfolio, inizio pagina"
+  },
+  "hero": {
+    "title": "Casi studio di siti web per saloni, studi e attività locali",
+    "lead": "Siti online da aprire e provare, velocità misurata e prezzi da pagare una sola volta.",
+    "work": "Guarda i lavori",
+    "prices": "Guarda i prezzi",
+    "statBuilds": "siti online mostrati",
+    "statLangs": "lingue del sito",
+    "statPrice": "prezzo di partenza, una tantum",
+    "statsLabel": "Dati principali"
+  },
+  "work": {
+    "title": "I lavori",
+    "intro": "Un sito di un cliente reale e otto concept per attività dimostrative.",
+    "filterLabel": "Filtra per tipo",
+    "concept": "Concept (attività dimostrativa)",
+    "real": "Cliente reale",
+    "open": "Apri il sito",
+    "newTab": "si apre in una nuova scheda",
+    "shot": "Home page di {{name}}",
+    "speed": "{{tool}}, {{date}}: mobile {{mobile}}, desktop {{desktop}}",
+    "siteLang": "Lingua del sito",
+    "stack": "Realizzato con",
+    "gallery": "Galleria 3D di tutti i lavori"
+  },
+  "filters": {
+    "all": "Tutti",
+    "nails": "Unghie",
+    "beauty": "Bellezza",
+    "pmu": "Trucco permanente",
+    "tattoo": "Tatuaggi",
+    "restaurant": "Ristorante"
+  },
+  "city": {
+    "Eindhoven": "Eindhoven",
+    "Antwerp": "Anversa",
+    "Toulouse": "Tolosa",
+    "Naples": "Napoli",
+    "Valencia": "Valencia",
+    "Nice": "Nizza",
+    "Marseille": "Marsiglia"
+  },
+  "langs": {
+    "en": "Inglese",
+    "fr": "Francese",
+    "es": "Spagnolo",
+    "it": "Italiano",
+    "multi": "Multilingue"
+  },
+  "stacks": {
+    "static": "HTML statico",
+    "react": "React + Vite, prerenderizzato",
+    "reactPlain": "React"
+  },
+  "desc": {
+    "green-73": "Ristorante mediterraneo vegetale con un menu 3D in più lingue.",
+    "lovely-nails": "Concept per un salone di unghie con galleria e richiesta di appuntamento.",
+    "plantin-beauty": "Concept per uno studio estetico con listino dettagliato.",
+    "beaute-toulouse": "Concept unghie e bellezza con durata e prezzo di ogni trattamento.",
+    "napoli-ink": "Concept per uno studio di tatuaggi con portfolio filtrabile e richiesta di seduta.",
+    "belleza-depilaria-valencia": "Concept di depilazione ed estetica con richiesta di appuntamento.",
+    "lea-maquillage-nice": "Concept di trucco permanente per sopracciglia, labbra ed eyeliner.",
+    "studio-confidence": "Concept di studio di trucco permanente dedicato alle sopracciglia.",
+    "cabiria-tattoo-naples": "Concept di studio fineline con portfolio numerato."
+  },
+  "quote": {
+    "title": "Da un cliente reale",
+    "note": "Green 73, citato nell’inglese originale."
+  },
+  "services": {
+    "title": "Servizi e prezzi",
+    "intro": "Ogni prezzo si paga una sola volta.",
+    "once": "una tantum",
+    "delivery": "Consegna: 2–7 giorni lavorativi in base all’ampiezza del progetto.",
+    "basic": {
+      "for": "Una pagina con i tuoi servizi e un modo per contattarti.",
+      "f1": "Sito di una pagina",
+      "f2": "Modulo e pulsante di contatto",
+      "f3": "Pensato per il mobile, veloce",
+      "f4": "Pagine privacy, termini e rimborsi",
+      "f5": "Consegna sul tuo dominio"
+    },
+    "standard": {
+      "for": "Ti servono anche pagina servizi, galleria e mappa.",
+      "f1": "Tutto ciò che include Basic",
+      "f2": "Home a più sezioni e pagina servizi",
+      "f3": "Galleria o portfolio",
+      "f4": "Mappa nella sezione contatti",
+      "f5": "Dati strutturati e 30 giorni di assistenza"
+    },
+    "premium": {
+      "for": "Prendi prenotazioni online o hai più sedi.",
+      "f1": "Tutto ciò che include Standard",
+      "f2": "Flusso di prenotazione o integrazione Calendly",
+      "f3": "Direzione fotografica",
+      "f4": "Struttura per più sedi o servizi",
+      "f5": "Obiettivo Lighthouse 95+ e 60 giorni di assistenza"
+    },
+    "saas": "Siti SaaS e di prodotto",
+    "saasText": "Dalla landing page al sito marketing completo.",
+    "audit": "Audit del sito",
+    "auditText": "Un audit scritto fino a 5 pagine: prestazioni, SEO, accessibilità e UX, con un elenco di correzioni in ordine di priorità.",
+    "cta": "Chiedi per il tuo sito"
+  },
+  "faq": {
+    "title": "Domande e risposte",
+    "q1": "Quanto costa un sito web?",
+    "a1": "Da $400, una tantum: Basic $400, Standard $500, Premium $700. I siti SaaS vanno da $1,200 a $4,500+ e l’audit scritto costa $199.",
+    "q2": "Quanto tempo ci vuole?",
+    "a2": "La consegna richiede 2–7 giorni lavorativi in base all’ampiezza del progetto.",
+    "q3": "Sono clienti reali?",
+    "a3": "Uno sì: Green 73, un ristorante. Gli altri otto sono concept per attività dimostrative inventate, per mostrare cosa può fare ogni tipo di sito.",
+    "q4": "Usate modelli o page builder?",
+    "a4": "Niente page builder né WordPress. Ogni sito è scritto in codice, in HTML, CSS e JavaScript oppure in React.",
+    "q5": "Cosa devo inviare?",
+    "a5": "Nome dell’attività, servizi e prezzi, orari, le foto che hai e cosa devono fare i visitatori sul sito. Invia tutto con il modulo di contatto su risesitelab.com."
+  },
+  "contact": {
+    "title": "Raccontaci la tua attività",
+    "text": "Usa il modulo di contatto sul sito dello studio.",
+    "button": "Apri il modulo di contatto"
+  },
+  "footer": {
+    "work": "Lavori",
+    "services": "Servizi",
+    "studio": "Studio",
+    "site": "Sito dello studio",
+    "contact": "Modulo di contatto",
+    "privacy": "Privacy",
+    "terms": "Termini",
+    "built": "Realizzato da",
+    "top": "Torna su"
+  }
+}

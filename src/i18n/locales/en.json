@@ -1,0 +1,147 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "label": "Main",
+    "work": "Work",
+    "services": "Pricing",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "open": "Open menu",
+    "close": "Close menu",
+    "menu": "Menu",
+    "language": "Language",
+    "home": "GrowthSite Portfolio, top of page"
+  },
+  "hero": {
+    "title": "Website case studies for salons, studios and local businesses",
+    "lead": "Live builds you can open and test, measured speed, and one-time pricing.",
+    "work": "See the work",
+    "prices": "See the prices",
+    "statBuilds": "live builds shown",
+    "statLangs": "site languages",
+    "statPrice": "starting price, paid once",
+    "statsLabel": "Key facts"
+  },
+  "work": {
+    "title": "The builds",
+    "intro": "One real client site and eight concept builds for demo businesses.",
+    "filterLabel": "Filter by type",
+    "concept": "Concept build (demo business)",
+    "real": "Real client",
+    "open": "Open live site",
+    "newTab": "opens in a new tab",
+    "shot": "Home page of {{name}}",
+    "speed": "{{tool}}, {{date}}: mobile {{mobile}}, desktop {{desktop}}",
+    "siteLang": "Site language",
+    "stack": "Built with",
+    "gallery": "3D gallery of all builds"
+  },
+  "filters": {
+    "all": "All",
+    "nails": "Nails",
+    "beauty": "Beauty",
+    "pmu": "PMU",
+    "tattoo": "Tattoo",
+    "restaurant": "Restaurant"
+  },
+  "city": {
+    "Eindhoven": "Eindhoven",
+    "Antwerp": "Antwerp",
+    "Toulouse": "Toulouse",
+    "Naples": "Naples",
+    "Valencia": "Valencia",
+    "Nice": "Nice",
+    "Marseille": "Marseille"
+  },
+  "langs": {
+    "en": "English",
+    "fr": "French",
+    "es": "Spanish",
+    "it": "Italian",
+    "multi": "Multilingual"
+  },
+  "stacks": {
+    "static": "Static HTML",
+    "react": "React + Vite, prerendered",
+    "reactPlain": "React"
+  },
+  "desc": {
+    "green-73": "Plant-based Mediterranean restaurant with a 3D menu in several languages.",
+    "lovely-nails": "Nail salon concept with a gallery and appointment requests.",
+    "plantin-beauty": "Beauty studio concept with an itemised treatment menu.",
+    "beaute-toulouse": "Nail and beauty concept with durations and prices per treatment.",
+    "napoli-ink": "Tattoo studio concept with portfolio filters and booking requests.",
+    "belleza-depilaria-valencia": "Hair removal and aesthetics concept with appointment requests.",
+    "lea-maquillage-nice": "Permanent make-up concept for brows, lips and eyeliner.",
+    "studio-confidence": "Permanent make-up studio concept focused on brows.",
+    "cabiria-tattoo-naples": "Fineline tattoo studio concept with a numbered portfolio."
+  },
+  "quote": {
+    "title": "From a real client",
+    "note": "Green 73, quoted in the original English."
+  },
+  "services": {
+    "title": "Services and pricing",
+    "intro": "Every price is paid once.",
+    "once": "paid once",
+    "delivery": "Delivery: 2–7 business days depending on project scope.",
+    "basic": {
+      "for": "One page with your services and a way to contact you.",
+      "f1": "Single-page site",
+      "f2": "Contact form and contact button",
+      "f3": "Mobile-first, fast loading",
+      "f4": "Privacy, terms and refund pages",
+      "f5": "Handoff to your domain"
+    },
+    "standard": {
+      "for": "You also need a services page, a gallery and a map.",
+      "f1": "Everything in Basic",
+      "f2": "Multi-section home and services page",
+      "f3": "Gallery or portfolio section",
+      "f4": "Map in the contact section",
+      "f5": "Structured data and 30 days of support"
+    },
+    "premium": {
+      "for": "You take bookings online or serve more than one location.",
+      "f1": "Everything in Standard",
+      "f2": "Booking flow or Calendly integration",
+      "f3": "Photography direction",
+      "f4": "Routing for several locations or services",
+      "f5": "Lighthouse 95+ target and 60 days of support"
+    },
+    "saas": "SaaS and product sites",
+    "saasText": "Landing pages to full marketing suites.",
+    "audit": "Website Audit",
+    "auditText": "A written audit of up to 5 pages: performance, SEO, accessibility and UX, with a prioritized fix list.",
+    "cta": "Ask about your site"
+  },
+  "faq": {
+    "title": "Questions and answers",
+    "q1": "What does a website cost?",
+    "a1": "From $400, paid once: Basic $400, Standard $500, Premium $700. SaaS sites run $1,200–$4,500+, and a written Website Audit is $199.",
+    "q2": "How long does it take?",
+    "a2": "Delivery takes 2–7 business days depending on project scope.",
+    "q3": "Are these real clients?",
+    "a3": "One is: Green 73, a restaurant. The other eight are concept builds for demo businesses that do not exist, made to show what each kind of site can do.",
+    "q4": "Do you use templates or page builders?",
+    "a4": "No page builders and no WordPress. Each build is written in code, as plain HTML, CSS and JavaScript or in React.",
+    "q5": "What should I send?",
+    "a5": "Your business name, services and prices, opening hours, any photos you have, and what visitors should do on the site. Send it with the contact form on risesitelab.com."
+  },
+  "contact": {
+    "title": "Tell us about your business",
+    "text": "Use the contact form on the studio site.",
+    "button": "Open the contact form"
+  },
+  "footer": {
+    "work": "Work",
+    "services": "Services",
+    "studio": "Studio",
+    "site": "Studio website",
+    "contact": "Contact form",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "built": "Built by",
+    "top": "Back to top"
+  }
+}

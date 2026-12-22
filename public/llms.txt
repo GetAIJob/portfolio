@@ -1,0 +1,14 @@
+# GrowthSite Portfolio
+
+> Website case studies by GrowthSite for beauty salons, tattoo studios and local businesses. One page, in English, Dutch, French and Italian.
+
+## What is on the page
+- Nine live builds: one real client site (Green 73, a restaurant) and eight concept builds for demo businesses that do not exist.
+- Pricing, paid once: Basic $400, Standard $500, Premium $700; SaaS sites $1,200–$4,500+; Website Audit $199.
+- Delivery: 2–7 business days depending on project scope.
+
+## Links
+- [Portfolio](https://portfolio.risesitelab.com/)
+- [3D gallery of all builds](https://premium-3d.risesitelab.com/)
+- [Studio website](https://risesitelab.com/)
+- [Contact form](https://risesitelab.com/#contact)
