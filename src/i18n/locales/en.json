@@ -24,10 +24,9 @@
   },
   "work": {
     "title": "The builds",
-    "intro": "One real client site and eight concept builds for demo businesses.",
+    "intro": "Nine concept builds for demo businesses and products.",
     "filterLabel": "Filter by type",
     "concept": "Concept build (demo business)",
-    "real": "Real client",
     "open": "Open live site",
     "newTab": "opens in a new tab",
     "shot": "Home page of {{name}}",
@@ -42,7 +41,7 @@
     "beauty": "Beauty",
     "pmu": "PMU",
     "tattoo": "Tattoo",
-    "restaurant": "Restaurant"
+    "saas": "SaaS"
   },
   "city": {
     "Eindhoven": "Eindhoven",
@@ -63,10 +62,9 @@
   "stacks": {
     "static": "Static HTML",
     "react": "React + Vite, prerendered",
-    "reactPlain": "React"
+    "astro": "Astro, static"
   },
   "desc": {
-    "green-73": "Plant-based Mediterranean restaurant with a 3D menu in several languages.",
     "lovely-nails": "Nail salon concept with a gallery and appointment requests.",
     "plantin-beauty": "Beauty studio concept with an itemised treatment menu.",
     "beaute-toulouse": "Nail and beauty concept with durations and prices per treatment.",
@@ -74,7 +72,8 @@
     "belleza-depilaria-valencia": "Hair removal and aesthetics concept with appointment requests.",
     "lea-maquillage-nice": "Permanent make-up concept for brows, lips and eyeliner.",
     "studio-confidence": "Permanent make-up studio concept focused on brows.",
-    "cabiria-tattoo-naples": "Fineline tattoo studio concept with a lettering preview and price list."
+    "cabiria-tattoo-naples": "Fineline tattoo studio concept with a lettering preview and price list.",
+    "lumen": "SaaS concept for an AI agent workspace, with pricing, blog and docs pages."
   },
   "quote": {
     "title": "From a real client",
@@ -123,7 +122,7 @@
     "q2": "How long does it take?",
     "a2": "Delivery takes 2–7 business days depending on project scope.",
     "q3": "Are these real clients?",
-    "a3": "One is: Green 73, a restaurant. The other eight are concept builds for demo businesses that do not exist, made to show what each kind of site can do.",
+    "a3": "No. The nine builds shown here are concept builds for businesses and products that do not exist, made to show what each kind of site can do. The quote on this page is from Green 73, a real client restaurant.",
     "q4": "Do you use templates or page builders?",
     "a4": "No page builders and no WordPress. Each build is written in code, as plain HTML, CSS and JavaScript or in React.",
     "q5": "What should I send?",

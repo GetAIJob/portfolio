@@ -24,10 +24,9 @@
   },
   "work": {
     "title": "Les réalisations",
-    "intro": "Un site client réel et huit sites concepts pour des entreprises de démonstration.",
+    "intro": "Neuf sites concepts pour des entreprises et des produits de démonstration.",
     "filterLabel": "Filtrer par type",
     "concept": "Site concept (entreprise de démonstration)",
-    "real": "Client réel",
     "open": "Ouvrir le site",
     "newTab": "s’ouvre dans un nouvel onglet",
     "shot": "Page d’accueil de {{name}}",
@@ -42,7 +41,7 @@
     "beauty": "Beauté",
     "pmu": "Maquillage permanent",
     "tattoo": "Tatouage",
-    "restaurant": "Restaurant"
+    "saas": "SaaS"
   },
   "city": {
     "Eindhoven": "Eindhoven",
@@ -63,10 +62,9 @@
   "stacks": {
     "static": "HTML statique",
     "react": "React + Vite, prérendu",
-    "reactPlain": "React"
+    "astro": "Astro, statique"
   },
   "desc": {
-    "green-73": "Restaurant méditerranéen végétal avec un menu 3D en plusieurs langues.",
     "lovely-nails": "Concept de salon d’ongles avec galerie et demande de rendez-vous.",
     "plantin-beauty": "Concept d’institut avec une carte des soins détaillée.",
     "beaute-toulouse": "Concept ongles et beauté avec durée et prix par prestation.",
@@ -74,7 +72,8 @@
     "belleza-depilaria-valencia": "Concept d’épilation et d’esthétique avec demande de rendez-vous.",
     "lea-maquillage-nice": "Concept de maquillage permanent : sourcils, lèvres et eye-liner.",
     "studio-confidence": "Concept de studio de maquillage permanent centré sur les sourcils.",
-    "cabiria-tattoo-naples": "Concept de studio de tatouage fineline avec aperçu de lettering et tarifs."
+    "cabiria-tattoo-naples": "Concept de studio de tatouage fineline avec aperçu de lettering et tarifs.",
+    "lumen": "Concept SaaS d’un espace de travail avec agents IA : tarifs, blog et documentation."
   },
   "quote": {
     "title": "Parole d’un client réel",
@@ -123,7 +122,7 @@
     "q2": "Quel est le délai ?",
     "a2": "La livraison prend 2 à 7 jours ouvrés selon l’ampleur du projet.",
     "q3": "S’agit-il de vrais clients ?",
-    "a3": "Un seul : Green 73, un restaurant. Les huit autres sont des sites concepts pour des entreprises de démonstration fictives, qui montrent ce que chaque type de site permet.",
+    "a3": "Non. Les neuf sites présentés ici sont des concepts pour des entreprises et des produits fictifs, qui montrent ce que chaque type de site permet. La citation de cette page vient de Green 73, un restaurant réellement client.",
     "q4": "Utilisez-vous des modèles ou des constructeurs de pages ?",
     "a4": "Ni constructeur de pages ni WordPress. Chaque site est codé, en HTML, CSS et JavaScript ou en React.",
     "q5": "Que dois-je envoyer ?",

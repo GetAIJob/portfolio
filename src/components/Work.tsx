@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { builds, SCORE_DATE, SCORE_TOOL, type Build, type Category } from '../content/builds'
 import { GALLERY_3D } from '../content/site'
 
-const FILTERS: ('all' | Category)[] = ['all', 'nails', 'beauty', 'pmu', 'tattoo', 'restaurant']
+const FILTERS: ('all' | Category)[] = ['all', 'nails', 'beauty', 'pmu', 'tattoo', 'saas']
 
 const srcSet = (slug: string, ext: string) => `/images/work/${slug}-400-v1.${ext} 400w, /images/work/${slug}-800-v1.${ext} 800w`
 const SIZES = '(max-width: 700px) calc(100vw - 40px), (max-width: 1040px) 46vw, 380px'
@@ -26,7 +26,7 @@ function Card({ build, hidden }: { build: Build; hidden: boolean }) {
         />
       </picture>
       <div className="card-body">
-        <p className={build.real ? 'tag tag-real' : 'tag'}>{build.real ? t('work.real') : t('work.concept')}</p>
+        <p className="tag">{t('work.concept')}</p>
         <h3>{build.name}</h3>
         {build.city && <p className="card-city">{t(`city.${build.city}`)}</p>}
         <p>{t(`desc.${build.slug}`)}</p>

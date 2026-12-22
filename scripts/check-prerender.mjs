@@ -14,7 +14,7 @@ expect('<main>', count(/<main[\s>]/g), 1)
 expect('project entries', count(/<li class="card"/g), 9)
 expect('FAQ answers', count(/<div class="qa">/g), 5)
 const text = html.replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/<!-- -->/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
-for (const needle of ['$400', '$500', '$700', '$199', '$1,200–$4,500+', '2–7 business days', 'Built by GrowthSite', 'Concept build (demo business)', 'Real client', '3D gallery of all builds']) {
+for (const needle of ['$400', '$500', '$700', '$199', '$1,200–$4,500+', '2–7 business days', 'Built by GrowthSite', 'Concept build (demo business)', 'Green 73 Team', '3D gallery of all builds']) {
   if (!text.includes(needle)) fail.push(`missing in static HTML: "${needle}"`)
 }
 if (/<link[^>]+modulepreload[^>]+vendor-3d/.test(html)) fail.push('vendor-3d is modulepreloaded')

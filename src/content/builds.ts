@@ -1,6 +1,6 @@
 // Sources: portfolio-kit/gs.config.json, docs/portfolio2 day reports, day8/HUB_INPUTS.md.
-// Scores: same-day Lighthouse 3-run medians (docs/portfolio2/day9/demo-lh.txt). Green 73 is never measured.
-export type Category = 'nails' | 'beauty' | 'pmu' | 'tattoo' | 'restaurant'
+// Scores: same-day Lighthouse 3-run medians (docs/portfolio2/day9/demo-lh.txt). The studio quote below the cards is from Green 73, which has no card.
+export type Category = 'nails' | 'beauty' | 'pmu' | 'tattoo' | 'saas'
 export interface Score {
   mobile: number
   desktop: number
@@ -12,10 +12,9 @@ export interface Build {
   categories: Category[]
   city?: 'Eindhoven' | 'Antwerp' | 'Toulouse' | 'Naples' | 'Valencia' | 'Nice' | 'Marseille'
   siteLang: 'en' | 'fr' | 'es' | 'it' | 'multi'
-  stack: 'static' | 'react' | 'reactPlain'
-  real: boolean
+  stack: 'static' | 'react' | 'astro'
   score?: Score
-  caseUrl: string
+  caseUrl?: string
   /** E8: /case-studies does not show these builds yet, so no link is rendered. */
   caseLive: boolean
 }
@@ -33,7 +32,7 @@ const demo = (
   siteLang: Build['siteLang'],
   stack: Build['stack'],
   caseSlug: string,
-): Build => ({ slug, name, url: site(slug), categories, city, siteLang, stack, real: false, score: scores[slug], caseUrl: caseStudy(caseSlug), caseLive: false })
+): Build => ({ slug, name, url: site(slug), categories, city, siteLang, stack, score: scores[slug], caseUrl: caseStudy(caseSlug), caseLive: false })
 
 /** Performance score, today, same settings for every demo. */
 const scores: Record<string, Score> = {
@@ -45,10 +44,11 @@ const scores: Record<string, Score> = {
   'lea-maquillage-nice': { mobile: 97, desktop: 97 },
   'studio-confidence': { mobile: 97, desktop: 99 },
   'cabiria-tattoo-naples': { mobile: 98, desktop: 100 },
+  lumen: { mobile: 96, desktop: 99 },
 }
 
 export const builds: Build[] = [
-  { slug: 'green-73', name: 'Green 73', url: site('green-73'), categories: ['restaurant'], siteLang: 'multi', stack: 'reactPlain', real: true, caseUrl: caseStudy('restaurant-website'), caseLive: false },
+  { slug: 'lumen', name: 'Lumen', url: site('lumen'), categories: ['saas'], siteLang: 'en', stack: 'astro', score: scores.lumen, caseLive: false },
   demo('lovely-nails', 'Lovely Nails', ['nails'], 'Eindhoven', 'en', 'static', 'nail-salon-website'),
   demo('plantin-beauty', 'Plantin Beauty Studio', ['beauty', 'pmu'], 'Antwerp', 'en', 'react', 'beauty-studio-website'),
   demo('beaute-toulouse', 'Ongles & Beauté', ['nails', 'beauty'], 'Toulouse', 'fr', 'react', 'nail-salon-website'),

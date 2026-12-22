@@ -24,10 +24,9 @@
   },
   "work": {
     "title": "De websites",
-    "intro": "Eén echte klantwebsite en acht conceptwebsites voor demobedrijven.",
+    "intro": "Negen conceptwebsites voor demobedrijven en demoproducten.",
     "filterLabel": "Filteren op type",
     "concept": "Conceptwebsite (demobedrijf)",
-    "real": "Echte klant",
     "open": "Live website openen",
     "newTab": "opent in een nieuw tabblad",
     "shot": "Startpagina van {{name}}",
@@ -42,7 +41,7 @@
     "beauty": "Beauty",
     "pmu": "PMU",
     "tattoo": "Tattoo",
-    "restaurant": "Restaurant"
+    "saas": "SaaS"
   },
   "city": {
     "Eindhoven": "Eindhoven",
@@ -63,10 +62,9 @@
   "stacks": {
     "static": "Statische HTML",
     "react": "React + Vite, vooraf gerenderd",
-    "reactPlain": "React"
+    "astro": "Astro, statisch"
   },
   "desc": {
-    "green-73": "Plantaardig mediterraan restaurant met een 3D-menu in meerdere talen.",
     "lovely-nails": "Concept voor een nagelsalon met galerij en afspraakaanvraag.",
     "plantin-beauty": "Concept voor een schoonheidsstudio met een uitgesplitst behandelmenu.",
     "beaute-toulouse": "Nagel- en beautyconcept met duur en prijs per behandeling.",
@@ -74,7 +72,8 @@
     "belleza-depilaria-valencia": "Concept voor ontharing en esthetiek met afspraakaanvraag.",
     "lea-maquillage-nice": "Concept voor permanente make-up van wenkbrauwen, lippen en eyeliner.",
     "studio-confidence": "Concept voor een PMU-studio met focus op wenkbrauwen.",
-    "cabiria-tattoo-naples": "Concept voor een fineline-tattoostudio met lettering-voorbeeld en prijslijst."
+    "cabiria-tattoo-naples": "Concept voor een fineline-tattoostudio met lettering-voorbeeld en prijslijst.",
+    "lumen": "SaaS-concept voor een werkruimte met AI-agents, met prijs-, blog- en documentatiepagina’s."
   },
   "quote": {
     "title": "Van een echte klant",
@@ -123,7 +122,7 @@
     "q2": "Hoe lang duurt het?",
     "a2": "De oplevering duurt 2–7 werkdagen, afhankelijk van de omvang van het project.",
     "q3": "Zijn dit echte klanten?",
-    "a3": "Eén wel: Green 73, een restaurant. De andere acht zijn conceptwebsites voor verzonnen demobedrijven, om te tonen wat elk type website kan.",
+    "a3": "Nee. De negen websites hier zijn concepten voor verzonnen bedrijven en producten, om te tonen wat elk type website kan. De quote op deze pagina komt van Green 73, een restaurant dat echt klant is.",
     "q4": "Gebruikt u sjablonen of paginabouwers?",
     "a4": "Geen paginabouwers en geen WordPress. Elke website wordt in code geschreven, in gewone HTML, CSS en JavaScript of in React.",
     "q5": "Wat moet ik opsturen?",

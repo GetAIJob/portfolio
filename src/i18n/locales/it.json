@@ -24,10 +24,9 @@
   },
   "work": {
     "title": "I lavori",
-    "intro": "Un sito di un cliente reale e otto concept per attività dimostrative.",
+    "intro": "Nove concept per attività e prodotti dimostrativi.",
     "filterLabel": "Filtra per tipo",
     "concept": "Concept (attività dimostrativa)",
-    "real": "Cliente reale",
     "open": "Apri il sito",
     "newTab": "si apre in una nuova scheda",
     "shot": "Home page di {{name}}",
@@ -42,7 +41,7 @@
     "beauty": "Bellezza",
     "pmu": "Trucco permanente",
     "tattoo": "Tatuaggi",
-    "restaurant": "Ristorante"
+    "saas": "SaaS"
   },
   "city": {
     "Eindhoven": "Eindhoven",
@@ -63,10 +62,9 @@
   "stacks": {
     "static": "HTML statico",
     "react": "React + Vite, prerenderizzato",
-    "reactPlain": "React"
+    "astro": "Astro, statico"
   },
   "desc": {
-    "green-73": "Ristorante mediterraneo vegetale con un menu 3D in più lingue.",
     "lovely-nails": "Concept per un salone di unghie con galleria e richiesta di appuntamento.",
     "plantin-beauty": "Concept per uno studio estetico con listino dettagliato.",
     "beaute-toulouse": "Concept unghie e bellezza con durata e prezzo di ogni trattamento.",
@@ -74,7 +72,8 @@
     "belleza-depilaria-valencia": "Concept di depilazione ed estetica con richiesta di appuntamento.",
     "lea-maquillage-nice": "Concept di trucco permanente per sopracciglia, labbra ed eyeliner.",
     "studio-confidence": "Concept di studio di trucco permanente dedicato alle sopracciglia.",
-    "cabiria-tattoo-naples": "Concept di studio fineline con anteprima lettering e listino prezzi."
+    "cabiria-tattoo-naples": "Concept di studio fineline con anteprima lettering e listino prezzi.",
+    "lumen": "Concept SaaS di uno spazio di lavoro con agenti IA, con prezzi, blog e documentazione."
   },
   "quote": {
     "title": "Da un cliente reale",
@@ -123,7 +122,7 @@
     "q2": "Quanto tempo ci vuole?",
     "a2": "La consegna richiede 2–7 giorni lavorativi in base all’ampiezza del progetto.",
     "q3": "Sono clienti reali?",
-    "a3": "Uno sì: Green 73, un ristorante. Gli altri otto sono concept per attività dimostrative inventate, per mostrare cosa può fare ogni tipo di sito.",
+    "a3": "No. I nove siti mostrati qui sono concept per attività e prodotti inventati, per mostrare cosa può fare ogni tipo di sito. La citazione in questa pagina è di Green 73, un ristorante nostro cliente reale.",
     "q4": "Usate modelli o page builder?",
     "a4": "Niente page builder né WordPress. Ogni sito è scritto in codice, in HTML, CSS e JavaScript oppure in React.",
     "q5": "Cosa devo inviare?",

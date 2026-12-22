@@ -3,7 +3,8 @@
 > Website case studies by GrowthSite for beauty salons, tattoo studios and local businesses. One page, in English, Dutch, French and Italian.
 
 ## What is on the page
-- Nine live builds: one real client site (Green 73, a restaurant) and eight concept builds for demo businesses that do not exist.
+- Nine live concept builds for demo businesses and products that do not exist, including a SaaS site.
+- One quote from a real client, Green 73, a restaurant.
 - Pricing, paid once: Basic $400, Standard $500, Premium $700; SaaS sites $1,200–$4,500+; Website Audit $199.
 - Delivery: 2–7 business days depending on project scope.
 
