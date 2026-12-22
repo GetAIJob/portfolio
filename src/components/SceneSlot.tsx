@@ -22,13 +22,9 @@ function canRender3d() {
   return !!gl
 }
 
-const SMALL = '(max-width: 767px)'
-const INTERACTIONS = ['pointerdown', 'keydown', 'touchstart', 'scroll'] as const
-
 /**
  * Server and first client render output the empty box (same size as the canvas), so hydration matches and CLS is 0.
- * Wide screens load the scene when the browser is idle after the first paint; small screens wait for the first
- * interaction, because starting WebGL during load costs too much main-thread time on phones.
+ * The scene is requested when the browser is idle after the first paint.
  */
 export function SceneSlot() {
   const [load, setLoad] = useState(false)
@@ -39,21 +35,11 @@ export function SceneSlot() {
     let timer = 0
     let frame = 0
     const start = () => setLoad(true)
-    const remove = () => INTERACTIONS.forEach((e) => window.removeEventListener(e, onFirst))
-    const onFirst = () => {
-      remove()
-      start()
-    }
-    if (window.matchMedia(SMALL).matches) {
-      INTERACTIONS.forEach((e) => window.addEventListener(e, onFirst, { passive: true }))
-    } else {
-      frame = requestAnimationFrame(() => {
-        if (window.requestIdleCallback) idle = window.requestIdleCallback(start, { timeout: 2500 })
-        else timer = window.setTimeout(start, 1200)
-      })
-    }
+    frame = requestAnimationFrame(() => {
+      if (window.requestIdleCallback) idle = window.requestIdleCallback(start, { timeout: 2500 })
+      else timer = window.setTimeout(start, 1200)
+    })
     return () => {
-      remove()
       cancelAnimationFrame(frame)
       clearTimeout(timer)
       if (idle) window.cancelIdleCallback(idle)
