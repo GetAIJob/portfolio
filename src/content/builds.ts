@@ -32,7 +32,7 @@ const demo = (
   siteLang: Build['siteLang'],
   stack: Build['stack'],
   caseSlug: string,
-): Build => ({ slug, name, url: site(slug), categories, city, siteLang, stack, score: scores[slug], caseUrl: caseStudy(caseSlug), caseLive: false })
+): Build => ({ slug, name, url: site(slug), categories, city, siteLang, stack, score: scores[slug], caseUrl: caseStudy(caseSlug), caseLive: true })
 
 /** Performance score, today, same settings for every demo. */
 const scores: Record<string, Score> = {
