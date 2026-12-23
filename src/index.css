@@ -696,3 +696,15 @@ img {
     transform: none;
   }
 }
+
+/* Sits above the card-wide live link so both stay clickable. */
+.case-link {
+  position: relative;
+  z-index: 2;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: underline;
+}

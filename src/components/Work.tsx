@@ -50,6 +50,11 @@ function Card({ build, hidden }: { build: Build; hidden: boolean }) {
           </span>
           <span aria-hidden="true"> ↗</span>
         </a>
+        {build.caseLive && build.caseUrl && (
+          <a className="case-link" href={build.caseUrl} rel="noopener">
+            {t('work.caseStudy', { name: build.name })}
+          </a>
+        )}
       </div>
     </li>
   )

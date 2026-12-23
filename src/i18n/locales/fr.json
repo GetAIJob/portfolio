@@ -28,6 +28,7 @@
     "filterLabel": "Filtrer par type",
     "concept": "Site concept (entreprise de démonstration)",
     "open": "Ouvrir le site",
+    "caseStudy": "Étude de cas {{name}} (en anglais)",
     "newTab": "s’ouvre dans un nouvel onglet",
     "shot": "Page d’accueil de {{name}}",
     "speed": "Performance {{tool}}, {{date}} : mobile {{mobile}}, ordinateur {{desktop}}",

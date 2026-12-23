@@ -28,6 +28,7 @@
     "filterLabel": "Filtra per tipo",
     "concept": "Concept (attività dimostrativa)",
     "open": "Apri il sito",
+    "caseStudy": "Caso studio {{name}} (in inglese)",
     "newTab": "si apre in una nuova scheda",
     "shot": "Home page di {{name}}",
     "speed": "Prestazioni {{tool}}, {{date}}: mobile {{mobile}}, desktop {{desktop}}",

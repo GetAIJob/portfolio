@@ -28,6 +28,7 @@
     "filterLabel": "Filteren op type",
     "concept": "Conceptwebsite (demobedrijf)",
     "open": "Live website openen",
+    "caseStudy": "Casestudy {{name}} (Engelstalig)",
     "newTab": "opent in een nieuw tabblad",
     "shot": "Startpagina van {{name}}",
     "speed": "{{tool}}-prestaties, {{date}}: mobiel {{mobile}}, desktop {{desktop}}",

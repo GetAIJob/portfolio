@@ -28,6 +28,7 @@
     "filterLabel": "Filter by type",
     "concept": "Concept build (demo business)",
     "open": "Open live site",
+    "caseStudy": "{{name}} case study",
     "newTab": "opens in a new tab",
     "shot": "Home page of {{name}}",
     "speed": "{{tool}} performance, {{date}}: mobile {{mobile}}, desktop {{desktop}}",
